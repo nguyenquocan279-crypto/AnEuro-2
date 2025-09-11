@@ -1,55 +1,81 @@
 <!DOCTYPE html>
 <html lang="vi">
   <head>
+    <style>
+      body {
+        background-color: rgb(220, 240, 119);
+        font-family: "Sofia", sans-serif;
+      }
+    </style>
     <meta charset="UTF-8" />
-    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="./hinh-anh/icon.png">
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Sofia"
+    />
     <title>AnEuro</title>
   </head>
   <body>
-    <h1>ABOUT ME</h1>
-    <p>
-      Xin chào, mình là Quốc An và đây là những dòng đầu tiên về việc học viết
-      Code!
-    </p>
-    <p>
-      Mình bắt đầu học ở Kênh YouTube Gà Lại Lập Trình và thật sự bất ngờ về
-      cách dạy của kênh
-    </p>
-    <p>
-      Mình là 1 tờ giấy trắng đúng nghĩa và bây giờ mình đang ở độ tuổi cũng khá
-      là ... nhưng mình hoàn toàn tiếp thu và thực hành được những gì mà Kênh
-      hướng dẫn
-    </p>
-    <p>
-      Mình hy vọng sau khóa học sẽ tự tin thay đổi trang cá nhân này thành 1
-      Trang chia sẻ - lan truyền cảm hứng cho các bạn nhiều hơn về việc tự học
-      tại nhà nhé
-    </p>
-    <hr />
-    <h2>Sơ qua về bản thân mình nhé</h2>
-    <img src="" alt="">
-    <ul>
-      <li>Họ và Tên: Nguyễn Quốc An</li>
-      <li>Tuổi: Mùi</li>
-      <li>Quê: TP Huế</li>
-      <li>
-        Sở Thích
-        <ol>
-          <li>Xem đá bòng</li>
-          <li>Đọc Sách</li>
-          <li>Tập yên tĩnh</li>
-        </ol>
-      </li>
-      <li>
-        Thông tin liên hệ
-        <ul>
-          <li>Email: <i>nguyenquocan279@gmail.com</i></li>
-          <li>FB: <i>Nguyễn Quốc An</i></li>
-        </ul>
-      </li>
-    </ul>
-    <a href="https://www.facebook.com/nik.nguyen91" target="_blank"
-      >Liên Hệ An nhé</a
-    >
+    <div class="container">
+      <header>
+        <h1>ABOUT ME</h1>
+        <nav>
+          <a href="#gioithieu">Giới thiệu</a>
+          <a href="#sothich">Sở thích</a>
+          <a href="#duan">Dự Án</a>
+        </nav>
+      </header>
+      <main>
+        <div class="left">
+          <img src="./hinh-anh/tattoo.jpg" alt="Thiên Bình" width="200" />
+          <ul>
+            <li>Họ và tên: Nguyễn Quốc An</li>
+            <li>Tuổi: Mùi</li>
+            <li>Quê: TP Huế</li>
+          </ul>
+        </div>
+        <div class="right">
+          <h2 id="gioithieu">Giới thiệu</h2>
+          <p>
+            Xin chào, mình là Quốc An và đây là những dòng đầu tiên về việc học
+            viết Code!
+          </p>
+          <p>
+            Mình bắt đầu học ở Kênh YouTube Gà Lại Lập Trình và thật sự bất ngờ
+            về cách dạy của kênh
+          </p>
+          <p>
+            Mình là 1 tờ giấy trắng đúng nghĩa và bây giờ mình đang ở độ tuổi
+            cũng khá là ... nhưng mình hoàn toàn tiếp thu và thực hành được
+            những gì mà Kênh hướng dẫn
+          </p>
+          <p>
+            Mình hy vọng sau khóa học sẽ tự tin thay đổi trang cá nhân này thành
+            1 Trang chia sẻ - lan truyền cảm hứng cho các bạn nhiều hơn về việc
+            tự học tại nhà nhé
+          </p>
+          <h2 id="sothich">Sở thích</h2>
+          <ul>
+            <li>Xem bóng đá</li>
+            <li>Đọc sách</li>
+            <li>Tập yên tĩnh</li>
+          </ul>
+          <h2 id="duan">Dự Án</h2>
+          <p>Sẽ cập nhật sau</p>
+        </div>
+      </main>
+      <footer>
+        <p id="lh">Liên hệ: nguyenquocan279@gmail.com</p>
+        <a
+          href="https://www.facebook.com/nik.nguyen91"
+          target="_blank"
+          class="btn-fb"
+        >
+          Facebook của An
+        </a>
+      </footer>
+    </div>
   </body>
 </html>
